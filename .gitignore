@@ -1,0 +1,11 @@
+# Data & outputs
+data/raw/
+outputs/
+artifacts/
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
