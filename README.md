@@ -1,4 +1,4 @@
-Credit Risk Scoring & Customer Segmentation
+# Credit Risk Scoring & Customer Segmentation
 _End-to-End Machine Learning Project_
 
 This repository presents a complete machine learning solution for **credit risk assessment and customer segmentation** using real-world financial datasets.  
