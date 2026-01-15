@@ -1,4 +1,4 @@
-`# Credit Risk Scoring & Customer Segmentation
+Credit Risk Scoring & Customer Segmentation
 _End-to-End Machine Learning Project_
 
 This repository presents a complete machine learning solution for **credit risk assessment and customer segmentation** using real-world financial datasets.  
@@ -81,47 +81,9 @@ Customer records with assigned cluster labels:
 
 ---
 
-## Project Structure
-Credit_Risk_Scoring_ML_Pipeline/
-│
-├── data/
-│ └── raw/ # Raw datasets
-│
-├── notebooks/ # EDA and visual analysis (Kaggle-style)
-│
-├── src/ # Production-ready ML pipelines
-│ ├── classification_train.py
-│ ├── classification_predict.py
-│ ├── clustering_train.py
-│ └── clustering_assign.py
-│
-├── artifacts/ # Saved models and preprocessing objects
-│
-├── outputs/ # Model predictions and cluster results
-│
-├── requirements.txt
-└── README.md
-
----
-
-## How to Run the Project
-
-### 1. Install Dependencies
-```bash
-pip install -r requirements.txt
-
-Train Models
-python `src/classification_train.py`
-python `src/clustering_train.py`
-
-Generate Predictions
-python `src/classification_predict.py`
-python `src/clustering_assign.py`
-
-
-Key Highlights
- * End-to-end ML pipelines (not notebook-only)
- * Real-world data cleaning challenges handled
- * Both supervised and unsupervised learning
- * Industry-style project structure
- * Reproducible and modular codebase
+### Key Highlights
+- End-to-end ML pipelines (not notebook-only)
+- Real-world data cleaning challenges handled
+- Both supervised and unsupervised learning
+- Industry-style project structure
+- Reproducible and modular codebase
